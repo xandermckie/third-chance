@@ -1,0 +1,6 @@
+Sandbox_EN = {
+	Sandbox_ThirdChance = "Third Chance",
+	Sandbox_ThirdChance_Chance = "Chance a killed zombie rises again (%)",
+	Sandbox_ThirdChance_MinDelay = "Minimum time before rising (real seconds)",
+	Sandbox_ThirdChance_MaxDelay = "Maximum time before rising (real seconds)",
+}

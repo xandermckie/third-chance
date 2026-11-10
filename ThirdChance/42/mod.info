@@ -1,0 +1,4 @@
+name=Third Chance
+id=ThirdChance
+versionMin=42.0.0
+description=Zombies you kill have a small chance to rise again a few minutes later: faster, and hunting you. Burn or remove the corpse to stop it.
